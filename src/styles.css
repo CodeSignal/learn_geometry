@@ -93,6 +93,7 @@ textarea {
 }
 
 .main-area {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -180,6 +181,32 @@ textarea {
 .toolbar-eraser:not(:disabled):hover {
   color: #b91c1c;
   background: rgba(185, 28, 28, 0.08);
+}
+
+@container (max-width: 40rem) {
+  .toolbar {
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    padding: 0.375rem 0.5rem;
+  }
+
+  .tool-buttons {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .toolbar-eraser {
+    margin-left: auto;
+  }
+
+  .toolbar-hint {
+    order: 1;
+    flex: 1 0 100%;
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+    overflow-wrap: anywhere;
+  }
 }
 
 /* Sidebar */
